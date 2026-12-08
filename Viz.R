@@ -1,8 +1,6 @@
 #!/usr/bin/env Rscript
 library(ggplot2)
 
-out_dir <- "/Users/opeyemimumuni/Library/CloudStorage/OneDrive-OldDominionUniversity/School/Life at AU/Analysis/NCVS-ITS 2012/Help-seeking Behaviour/Manuscript_IRV_Study1/figures"
-data_dir <- "/Users/opeyemimumuni/Library/CloudStorage/OneDrive-OldDominionUniversity/School/Life at AU/Analysis/NCVS-ITS 2012/Help-seeking Behaviour/Analysis/study1_output"
 dir.create(out_dir, showWarnings = FALSE, recursive = TRUE)
 
 # ---- Figure 1: Joint typology ----
